@@ -7,7 +7,7 @@
 
 **Browser automation scaffolding for systems that resist API integration**
 
-[![Repos](https://img.shields.io/badge/Repos-20%20live-brightgreen?style=flat-square)](https://github.com/orgs/Browser-Automation-Hub/repositories)
+[![Repos](https://img.shields.io/badge/Repos-30%20live-brightgreen?style=flat-square)](https://github.com/orgs/Browser-Automation-Hub/repositories)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Powered by AnchorBrowser](https://img.shields.io/badge/Cloud%20option-AnchorBrowser-orange?style=flat-square)](https://anchorbrowser.io)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -58,6 +58,16 @@ Every repository follows the same structure:
 
 | | System | Category | Repository |
 |--|--------|----------|------------|
+| 💊 | [Veeva Vault](https://github.com/Browser-Automation-Hub/veeva-vault-browser-automation) | Life Sciences | [`veeva-vault-browser-automation`](https://github.com/Browser-Automation-Hub/veeva-vault-browser-automation) |
+| 🎓 | [Ellucian Banner](https://github.com/Browser-Automation-Hub/ellucian-banner-erp-browser-automation) | Education | [`ellucian-banner-erp-browser-automation`](https://github.com/Browser-Automation-Hub/ellucian-banner-erp-browser-automation) |
+| ⚙️ | [NextGen EHR](https://github.com/Browser-Automation-Hub/nextgen-ehr-browser-automation) | Automation | [`nextgen-ehr-browser-automation`](https://github.com/Browser-Automation-Hub/nextgen-ehr-browser-automation) |
+| ⚙️ | [PointClickCare](https://github.com/Browser-Automation-Hub/pointclickcare-browser-automation) | Automation | [`pointclickcare-browser-automation`](https://github.com/Browser-Automation-Hub/pointclickcare-browser-automation) |
+| ⚙️ | [Procore](https://github.com/Browser-Automation-Hub/procore-browser-automation) | Automation | [`procore-browser-automation`](https://github.com/Browser-Automation-Hub/procore-browser-automation) |
+| ⚙️ | [Yardi Voyager](https://github.com/Browser-Automation-Hub/yardi-voyager-browser-automation) | Automation | [`yardi-voyager-browser-automation`](https://github.com/Browser-Automation-Hub/yardi-voyager-browser-automation) |
+| ⚙️ | [SAP Concur](https://github.com/Browser-Automation-Hub/sap-concur-browser-automation) | Automation | [`sap-concur-browser-automation`](https://github.com/Browser-Automation-Hub/sap-concur-browser-automation) |
+| ⚙️ | [SSA my Social Security](https://github.com/Browser-Automation-Hub/ssa-my-social-security-browser-automation) | Automation | [`ssa-my-social-security-browser-automation`](https://github.com/Browser-Automation-Hub/ssa-my-social-security-browser-automation) |
+| ⚙️ | [USPS Click-N-Ship](https://github.com/Browser-Automation-Hub/usps-click-n-ship-browser-automation) | Automation | [`usps-click-n-ship-browser-automation`](https://github.com/Browser-Automation-Hub/usps-click-n-ship-browser-automation) |
+| ⚙️ | [VA VistA](https://github.com/Browser-Automation-Hub/va-vista-browser-automation) | Automation | [`va-vista-browser-automation`](https://github.com/Browser-Automation-Hub/va-vista-browser-automation) |
 | 👥 | [Kronos Workforce](https://github.com/Browser-Automation-Hub/kronos-workforce-browser-automation) | HR & Payroll | [`kronos-workforce-browser-automation`](https://github.com/Browser-Automation-Hub/kronos-workforce-browser-automation) |
 | 🎓 | [Banner Student](https://github.com/Browser-Automation-Hub/ellucian-banner-browser-automation) | Education | [`ellucian-banner-browser-automation`](https://github.com/Browser-Automation-Hub/ellucian-banner-browser-automation) |
 | 💰 | [Sage 300](https://github.com/Browser-Automation-Hub/sage-300-browser-automation) | Accounting | [`sage-300-browser-automation`](https://github.com/Browser-Automation-Hub/sage-300-browser-automation) |
@@ -81,7 +91,7 @@ Every repository follows the same structure:
 
 ### 🔜 Coming Soon
 
-👥 UKG Pro &nbsp;·&nbsp; 👥 Cornerstone OnDemand &nbsp;·&nbsp; 🏢 JD Edwards &nbsp;·&nbsp; 🏢 Infor CloudSuite &nbsp;·&nbsp; 🏢 NetSuite &nbsp;·&nbsp; 🏢 Dynamics GP &nbsp;·&nbsp; 🏢 Lawson S3 &nbsp;·&nbsp; 🔧 IBM Maximo &nbsp;·&nbsp; 🎓 Ellucian Banner &nbsp;·&nbsp; 🏛️ Tyler Munis &nbsp;·&nbsp; 💊 Veeva Vault &nbsp;·&nbsp; 📋 Taleo
+👥 UKG Pro &nbsp;·&nbsp; 👥 Cornerstone OnDemand &nbsp;·&nbsp; 🏢 JD Edwards &nbsp;·&nbsp; 🏢 Infor CloudSuite &nbsp;·&nbsp; 🏢 NetSuite &nbsp;·&nbsp; 🏢 Dynamics GP &nbsp;·&nbsp; 🏢 Lawson S3 &nbsp;·&nbsp; 🔧 IBM Maximo &nbsp;·&nbsp; 🏛️ Tyler Munis &nbsp;·&nbsp; 📋 Taleo
 
 > New repos published daily. [Watch this org](https://github.com/Browser-Automation-Hub) to get notified.
 
